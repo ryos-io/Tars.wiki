@@ -56,7 +56,7 @@ You can override the MOTD by creating a new branding file under "~/.tars/brandin
 ```
 (def config {:prompt "tars"})
 ```
-<a name="4">How to extend TARS by adding new commands ?</a>
+<a name="4">How to extend by adding new commands ?</a>
 ---
 To add your own commands you can use the TARS DSL:
 
