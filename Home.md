@@ -11,7 +11,7 @@
 <a name="1">What is TARS ?</a>
 ---
 
-TARS is a framework, which provides a command-line interface to interact with users of your applications like  CLI clients e.g mongo, mysql, etc. TARS provides a baseline functionality of a CLI.  It even understands a few commands like "help" and "quit". You only need to extend it to make TARS understand your custom commands.
+TARS is a framework, which provides a command-line interface to interact with users of your applications like  CLI clients e.g mongo, mysql, etc. TARS provides a baseline functionality of a command-line application.  It even understands a few commands like "help" and "quit". You only need to extend it to make TARS understand your custom commands according.
 
 <a name="2">How to use TARS in your command-line projects ?</a>
 ---
@@ -79,4 +79,10 @@ To add your own commands you can use the TARS DSL:
 ```
 
 <a name="5">How to use colors in outputs ?</a>
-TBD
+---
+There are some color codes defined in ```io.moo.tars.colors``` namespace. 
+To use them, just wrap the color-code and reset-color symbol around your text:
+```
+(r/prints print _B "Hello world!" _R_)
+```
+This writes a blue "Hello world" out and then after it resets the color mode. 
