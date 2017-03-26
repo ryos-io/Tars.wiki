@@ -1,4 +1,4 @@
-![TARS](http://www.moo.io/img/tars2.jpg)
+![TARS](http://www.ryos.io/img/tars2.jpg)
 ===
 
 <a href="#1">What is TARS ? </a><br/>
@@ -21,7 +21,7 @@ To add the CLI into your application just add the dependency and the define the 
 ```
 (defproject your-app "0.1.0-SNAPSHOT"
   :dependencies [[org.clojure/clojure "1.5.1"]
-                 [io.moo/tars "0.1.4"]]
+                 [io.ryos/tars "0.1.4"]]
   :main io.moo.tars.container)
 ```
 
@@ -38,7 +38,7 @@ the CLI will be available for user interaction with a default MOTD and prompt. Y
 `||'   |#|
  ||__.-"-"-.___
  `---| . . |--.\     TARS version 0.1.0 [ Type 'help' to get help! ]
-     | : : |  |_|    https://github.com/mooito/tars
+     | : : |  |_|    https://github.com/ryos-io/tars
      `..-..' ( I )
       || ||   | |
       || ||   |_|
@@ -63,8 +63,8 @@ To add your own commands you can use the TARS DSL:
 ```
 (ns test-prj.core
   (:gen-class)
-  (:require [io.moo.tars.container :as c])
-  (:use io.moo.tars.dsl))
+  (:require [io.ryos.tars.container :as c])
+  (:use io.ryos.tars.dsl))
 
 ;; add a new command called "test"
 (add-command "test"
@@ -80,7 +80,7 @@ To add your own commands you can use the TARS DSL:
 
 <a name="5">How to use colors in outputs ?</a>
 ---
-There are some color codes defined in ```io.moo.tars.colors``` namespace. 
+There are some color codes defined in ```io.ryos.tars.colors``` namespace. 
 To use them, just wrap the color-code and reset-color symbol around your text:
 ```
 (r/prints print _B "Hello world!" _R_)
